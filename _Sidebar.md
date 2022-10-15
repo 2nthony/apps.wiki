@@ -1,0 +1,2 @@
+ - Privacy Policy
+   - [Timer It](https://github.com/2nthony/apps/wiki/%5BTimer-It%5D-Privacy-Policy)
